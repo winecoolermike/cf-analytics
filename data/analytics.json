@@ -1,0 +1,1026 @@
+{
+  "generated_at_utc": "2026-12-17T02:42:34Z",
+  "generated_at_pacific": "Dec 16, 2026 06:42 PM PST",
+  "account_id": "99d8c5b58736116cdcffe5eba5a658cb",
+  "token_var_used": "CF_ESB_TOKEN",
+  "token_probes": [
+    {
+      "token_var": "CF_ANALYTICS_TOKEN",
+      "result": "not set"
+    },
+    {
+      "token_var": "CLOUDFLARE_API_TOKEN",
+      "result": "verify failed: HTTP 401: Invalid API Token (code 1000)"
+    },
+    {
+      "token_var": "CF_ESB_TOKEN",
+      "result": "valid",
+      "accounts_readable": 1,
+      "web_analytics_readable": true,
+      "zone_analytics_readable": true
+    }
+  ],
+  "rum_site_list_available": false,
+  "rum_site_tags_seen_90d": {
+    "7a894cbc40254893a6859f47fdf3a565": [
+      "patchmeter.com",
+      "www.patchmeter.com"
+    ],
+    "0bbed479ce314b70ae63aff57b12b677": [
+      "esportsscoreboard.com"
+    ],
+    "5050a69204954ea5a135278646136154": [
+      "whatceosbuy.com",
+      "www.whatceosbuy.com"
+    ]
+  },
+  "sites": [
+    {
+      "domain": "whatceosbuy.com",
+      "zone_id": "112b55e97c7679e27f5cc9c8491bc82b",
+      "rum_site_tag": "5050a69204954ea5a135278646136154",
+      "windows": {
+        "7d": {
+          "web_analytics": {
+            "ok": true,
+            "pageviews": 7,
+            "visits": 7,
+            "daily": [
+              {
+                "date": "2026-12-09",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-10",
+                "pageviews": 1,
+                "visits": 1
+              },
+              {
+                "date": "2026-12-11",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-12",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-13",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-14",
+                "pageviews": 5,
+                "visits": 5
+              },
+              {
+                "date": "2026-12-15",
+                "pageviews": 1,
+                "visits": 1
+              },
+              {
+                "date": "2026-12-16",
+                "pageviews": 0,
+                "visits": 0
+              }
+            ],
+            "top_pages": [
+              {
+                "name": "/",
+                "pageviews": 7,
+                "visits": 7
+              }
+            ],
+            "referrers": [
+              {
+                "name": "(direct / none)",
+                "pageviews": 7,
+                "visits": 7
+              }
+            ],
+            "countries": [
+              {
+                "name": "US",
+                "pageviews": 6,
+                "visits": 6
+              },
+              {
+                "name": "CN",
+                "pageviews": 1,
+                "visits": 1
+              }
+            ]
+          },
+          "zone": {
+            "ok": true,
+            "requests": 14095,
+            "visits": 936,
+            "bytes_adaptive": 63358463,
+            "top_pages_by_visits": [
+              {
+                "path": "/",
+                "requests": 1231,
+                "visits": 464
+              },
+              {
+                "path": "/nvda",
+                "requests": 67,
+                "visits": 29
+              },
+              {
+                "path": "/intc",
+                "requests": 58,
+                "visits": 26
+              },
+              {
+                "path": "/pltr",
+                "requests": 56,
+                "visits": 26
+              },
+              {
+                "path": "/hood",
+                "requests": 54,
+                "visits": 23
+              },
+              {
+                "path": "/amzn",
+                "requests": 49,
+                "visits": 23
+              },
+              {
+                "path": "/spcx",
+                "requests": 50,
+                "visits": 21
+              },
+              {
+                "path": "/googl",
+                "requests": 40,
+                "visits": 21
+              },
+              {
+                "path": "/avgo",
+                "requests": 45,
+                "visits": 20
+              },
+              {
+                "path": "/nok",
+                "requests": 33,
+                "visits": 20
+              }
+            ],
+            "countries_by_visits": [
+              {
+                "country": "US",
+                "requests": 2526,
+                "visits": 688
+              },
+              {
+                "country": "DE",
+                "requests": 387,
+                "visits": 38
+              },
+              {
+                "country": "NL",
+                "requests": 6712,
+                "visits": 33
+              },
+              {
+                "country": "FR",
+                "requests": 238,
+                "visits": 18
+              },
+              {
+                "country": "SG",
+                "requests": 197,
+                "visits": 18
+              },
+              {
+                "country": "BR",
+                "requests": 53,
+                "visits": 17
+              },
+              {
+                "country": "CN",
+                "requests": 66,
+                "visits": 16
+              },
+              {
+                "country": "GB",
+                "requests": 601,
+                "visits": 14
+              },
+              {
+                "country": "CH",
+                "requests": 109,
+                "visits": 12
+              },
+              {
+                "country": "UA",
+                "requests": 11,
+                "visits": 10
+              }
+            ],
+            "countries_by_requests": [
+              {
+                "country": "NL",
+                "requests": 6712,
+                "visits": 33
+              },
+              {
+                "country": "US",
+                "requests": 2526,
+                "visits": 688
+              },
+              {
+                "country": "BE",
+                "requests": 1684,
+                "visits": 5
+              },
+              {
+                "country": "GB",
+                "requests": 601,
+                "visits": 14
+              },
+              {
+                "country": "JP",
+                "requests": 574,
+                "visits": 7
+              },
+              {
+                "country": "DE",
+                "requests": 387,
+                "visits": 38
+              },
+              {
+                "country": "IL",
+                "requests": 281,
+                "visits": 4
+              },
+              {
+                "country": "FR",
+                "requests": 238,
+                "visits": 18
+              },
+              {
+                "country": "SG",
+                "requests": 197,
+                "visits": 18
+              },
+              {
+                "country": "PL",
+                "requests": 143,
+                "visits": 6
+              }
+            ],
+            "referrers": {
+              "ok": false,
+              "error": "HTTP 200: zone '112b55e97c7679e27f5cc9c8491bc82b' does not have access to the field 'clientrefererhost' from the path"
+            },
+            "daily_ok": true,
+            "daily": [
+              {
+                "date": "2026-12-10",
+                "requests": 784,
+                "pageviews": 76,
+                "uniques": 97,
+                "bytes": 4519546,
+                "threats": 11
+              },
+              {
+                "date": "2026-12-11",
+                "requests": 207,
+                "pageviews": 92,
+                "uniques": 102,
+                "bytes": 1750926,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-12",
+                "requests": 367,
+                "pageviews": 173,
+                "uniques": 128,
+                "bytes": 2171073,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-13",
+                "requests": 302,
+                "pageviews": 107,
+                "uniques": 85,
+                "bytes": 2030303,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-14",
+                "requests": 7669,
+                "pageviews": 526,
+                "uniques": 271,
+                "bytes": 29786308,
+                "threats": 20
+              },
+              {
+                "date": "2026-12-15",
+                "requests": 1590,
+                "pageviews": 149,
+                "uniques": 132,
+                "bytes": 8427687,
+                "threats": 20
+              },
+              {
+                "date": "2026-12-16",
+                "requests": 2310,
+                "pageviews": 114,
+                "uniques": 120,
+                "bytes": 12064155,
+                "threats": 39
+              },
+              {
+                "date": "2026-12-17",
+                "requests": 149,
+                "pageviews": 70,
+                "uniques": 56,
+                "bytes": 2292721,
+                "threats": 0
+              }
+            ],
+            "daily_note": "UTC calendar days from 2026-12-10 to 2026-12-17 (first and last day may be partial relative to the rolling window).",
+            "pageviews": 1307,
+            "bytes": 63042719,
+            "requests_daily_sum": 13378,
+            "threats": 90,
+            "daily_uniques_sum": 991
+          }
+        },
+        "30d": {
+          "web_analytics": {
+            "ok": true,
+            "pageviews": 60,
+            "visits": 10,
+            "daily": [
+              {
+                "date": "2026-11-16",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-17",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-18",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-19",
+                "pageviews": 20,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-20",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-21",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-22",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-23",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-24",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-25",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-26",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-27",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-28",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-29",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-11-30",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-01",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-02",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-03",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-04",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-05",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-06",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-07",
+                "pageviews": 30,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-08",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-09",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-10",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-11",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-12",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-13",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-14",
+                "pageviews": 10,
+                "visits": 10
+              },
+              {
+                "date": "2026-12-15",
+                "pageviews": 0,
+                "visits": 0
+              },
+              {
+                "date": "2026-12-16",
+                "pageviews": 0,
+                "visits": 0
+              }
+            ],
+            "top_pages": [
+              {
+                "name": "/",
+                "pageviews": 10,
+                "visits": 10
+              },
+              {
+                "name": "/bigbuys",
+                "pageviews": 10,
+                "visits": 0
+              },
+              {
+                "name": "/crwv",
+                "pageviews": 10,
+                "visits": 0
+              },
+              {
+                "name": "/intc",
+                "pageviews": 10,
+                "visits": 0
+              },
+              {
+                "name": "/mstr",
+                "pageviews": 10,
+                "visits": 0
+              },
+              {
+                "name": "/open",
+                "pageviews": 10,
+                "visits": 0
+              }
+            ],
+            "referrers": [
+              {
+                "name": "whatceosbuy.com",
+                "pageviews": 50,
+                "visits": 0
+              },
+              {
+                "name": "(direct / none)",
+                "pageviews": 10,
+                "visits": 10
+              }
+            ],
+            "countries": [
+              {
+                "name": "US",
+                "pageviews": 60,
+                "visits": 10
+              }
+            ]
+          },
+          "zone": {
+            "ok": true,
+            "requests": 44410,
+            "visits": 3240,
+            "bytes_adaptive": 229865370,
+            "top_pages_by_visits": [
+              {
+                "path": "/",
+                "requests": 3790,
+                "visits": 1370
+              },
+              {
+                "path": "/nvda",
+                "requests": 350,
+                "visits": 160
+              },
+              {
+                "path": "/spcx",
+                "requests": 420,
+                "visits": 150
+              },
+              {
+                "path": "/intc",
+                "requests": 240,
+                "visits": 110
+              },
+              {
+                "path": "/msft",
+                "requests": 170,
+                "visits": 100
+              },
+              {
+                "path": "/crwv",
+                "requests": 170,
+                "visits": 100
+              },
+              {
+                "path": "/pltr",
+                "requests": 130,
+                "visits": 100
+              },
+              {
+                "path": "/googl",
+                "requests": 120,
+                "visits": 90
+              },
+              {
+                "path": "/rklb",
+                "requests": 180,
+                "visits": 90
+              },
+              {
+                "path": "/sofi",
+                "requests": 210,
+                "visits": 80
+              }
+            ],
+            "countries_by_visits": [
+              {
+                "country": "US",
+                "requests": 10180,
+                "visits": 2390
+              },
+              {
+                "country": "GB",
+                "requests": 1960,
+                "visits": 200
+              },
+              {
+                "country": "DE",
+                "requests": 1050,
+                "visits": 80
+              },
+              {
+                "country": "CN",
+                "requests": 230,
+                "visits": 70
+              },
+              {
+                "country": "CA",
+                "requests": 210,
+                "visits": 60
+              },
+              {
+                "country": "KR",
+                "requests": 160,
+                "visits": 40
+              },
+              {
+                "country": "FR",
+                "requests": 1730,
+                "visits": 40
+              },
+              {
+                "country": "ID",
+                "requests": 430,
+                "visits": 40
+              },
+              {
+                "country": "NL",
+                "requests": 12100,
+                "visits": 40
+              },
+              {
+                "country": "FI",
+                "requests": 70,
+                "visits": 40
+              }
+            ],
+            "countries_by_requests": [
+              {
+                "country": "BE",
+                "requests": 12280,
+                "visits": 30
+              },
+              {
+                "country": "NL",
+                "requests": 12100,
+                "visits": 40
+              },
+              {
+                "country": "US",
+                "requests": 10180,
+                "visits": 2390
+              },
+              {
+                "country": "GB",
+                "requests": 1960,
+                "visits": 200
+              },
+              {
+                "country": "FR",
+                "requests": 1730,
+                "visits": 40
+              },
+              {
+                "country": "DE",
+                "requests": 1050,
+                "visits": 80
+              },
+              {
+                "country": "JP",
+                "requests": 680,
+                "visits": 20
+              },
+              {
+                "country": "RU",
+                "requests": 640,
+                "visits": 0
+              },
+              {
+                "country": "ID",
+                "requests": 430,
+                "visits": 40
+              },
+              {
+                "country": "SG",
+                "requests": 430,
+                "visits": 30
+              }
+            ],
+            "referrers": {
+              "ok": false,
+              "error": "HTTP 200: zone '112b55e97c7679e27f5cc9c8491bc82b' does not have access to the field 'clientrefererhost' from the path"
+            },
+            "daily_ok": true,
+            "daily": [
+              {
+                "date": "2026-11-17",
+                "requests": 812,
+                "pageviews": 107,
+                "uniques": 116,
+                "bytes": 4732995,
+                "threats": 23
+              },
+              {
+                "date": "2026-11-18",
+                "requests": 2215,
+                "pageviews": 159,
+                "uniques": 137,
+                "bytes": 5279126,
+                "threats": 26
+              },
+              {
+                "date": "2026-11-19",
+                "requests": 636,
+                "pageviews": 167,
+                "uniques": 139,
+                "bytes": 4303521,
+                "threats": 4
+              },
+              {
+                "date": "2026-11-20",
+                "requests": 976,
+                "pageviews": 126,
+                "uniques": 141,
+                "bytes": 4263968,
+                "threats": 8
+              },
+              {
+                "date": "2026-11-21",
+                "requests": 1338,
+                "pageviews": 195,
+                "uniques": 190,
+                "bytes": 6846979,
+                "threats": 12
+              },
+              {
+                "date": "2026-11-22",
+                "requests": 1671,
+                "pageviews": 170,
+                "uniques": 125,
+                "bytes": 3383784,
+                "threats": 2
+              },
+              {
+                "date": "2026-11-23",
+                "requests": 179,
+                "pageviews": 89,
+                "uniques": 113,
+                "bytes": 1052142,
+                "threats": 0
+              },
+              {
+                "date": "2026-11-24",
+                "requests": 3090,
+                "pageviews": 140,
+                "uniques": 160,
+                "bytes": 28036423,
+                "threats": 4
+              },
+              {
+                "date": "2026-11-25",
+                "requests": 535,
+                "pageviews": 83,
+                "uniques": 99,
+                "bytes": 3113570,
+                "threats": 10
+              },
+              {
+                "date": "2026-11-26",
+                "requests": 929,
+                "pageviews": 96,
+                "uniques": 102,
+                "bytes": 6698056,
+                "threats": 7
+              },
+              {
+                "date": "2026-11-27",
+                "requests": 909,
+                "pageviews": 175,
+                "uniques": 121,
+                "bytes": 5426556,
+                "threats": 3
+              },
+              {
+                "date": "2026-11-28",
+                "requests": 219,
+                "pageviews": 98,
+                "uniques": 121,
+                "bytes": 1722320,
+                "threats": 1
+              },
+              {
+                "date": "2026-11-29",
+                "requests": 478,
+                "pageviews": 73,
+                "uniques": 108,
+                "bytes": 6902804,
+                "threats": 3
+              },
+              {
+                "date": "2026-11-30",
+                "requests": 2488,
+                "pageviews": 135,
+                "uniques": 113,
+                "bytes": 7412044,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-01",
+                "requests": 879,
+                "pageviews": 131,
+                "uniques": 122,
+                "bytes": 5398817,
+                "threats": 12
+              },
+              {
+                "date": "2026-12-02",
+                "requests": 436,
+                "pageviews": 123,
+                "uniques": 91,
+                "bytes": 2581826,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-03",
+                "requests": 304,
+                "pageviews": 151,
+                "uniques": 125,
+                "bytes": 1891897,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-04",
+                "requests": 2536,
+                "pageviews": 141,
+                "uniques": 124,
+                "bytes": 10481731,
+                "threats": 25
+              },
+              {
+                "date": "2026-12-05",
+                "requests": 555,
+                "pageviews": 134,
+                "uniques": 123,
+                "bytes": 2943392,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-06",
+                "requests": 248,
+                "pageviews": 82,
+                "uniques": 112,
+                "bytes": 1550781,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-07",
+                "requests": 3159,
+                "pageviews": 71,
+                "uniques": 99,
+                "bytes": 32036003,
+                "threats": 22
+              },
+              {
+                "date": "2026-12-08",
+                "requests": 422,
+                "pageviews": 152,
+                "uniques": 100,
+                "bytes": 2321614,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-09",
+                "requests": 427,
+                "pageviews": 81,
+                "uniques": 118,
+                "bytes": 2713132,
+                "threats": 1
+              },
+              {
+                "date": "2026-12-10",
+                "requests": 784,
+                "pageviews": 76,
+                "uniques": 97,
+                "bytes": 4519546,
+                "threats": 11
+              },
+              {
+                "date": "2026-12-11",
+                "requests": 207,
+                "pageviews": 92,
+                "uniques": 102,
+                "bytes": 1750926,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-12",
+                "requests": 367,
+                "pageviews": 173,
+                "uniques": 128,
+                "bytes": 2171073,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-13",
+                "requests": 302,
+                "pageviews": 107,
+                "uniques": 85,
+                "bytes": 2030303,
+                "threats": 0
+              },
+              {
+                "date": "2026-12-14",
+                "requests": 7669,
+                "pageviews": 526,
+                "uniques": 271,
+                "bytes": 29786308,
+                "threats": 20
+              },
+              {
+                "date": "2026-12-15",
+                "requests": 1590,
+                "pageviews": 149,
+                "uniques": 132,
+                "bytes": 8427687,
+                "threats": 20
+              },
+              {
+                "date": "2026-12-16",
+                "requests": 2310,
+                "pageviews": 114,
+                "uniques": 120,
+                "bytes": 12064155,
+                "threats": 39
+              },
+              {
+                "date": "2026-12-17",
+                "requests": 149,
+                "pageviews": 70,
+                "uniques": 56,
+                "bytes": 2292721,
+                "threats": 0
+              }
+            ],
+            "daily_note": "UTC calendar days from 2026-11-17 to 2026-12-17 (first and last day may be partial relative to the rolling window).",
+            "pageviews": 4186,
+            "bytes": 214136200,
+            "requests_daily_sum": 38819,
+            "threats": 253,
+            "daily_uniques_sum": 3790
+          }
+        }
+      }
+    }
+  ],
+  "errors": [
+    {
+      "call": "GET /user/tokens/verify",
+      "token_var": "CLOUDFLARE_API_TOKEN",
+      "error": "HTTP 401: Invalid API Token (code 1000)"
+    },
+    {
+      "call": "GET /accounts/{account_id}/rum/site_info/list",
+      "token_var": "CF_ESB_TOKEN",
+      "error": "HTTP 403: Authentication error (code 10000)"
+    },
+    {
+      "call": "GraphQL httpRequestsAdaptiveGroups clientRefererHost 7d",
+      "token_var": "CF_ESB_TOKEN",
+      "error": "HTTP 200: zone '112b55e97c7679e27f5cc9c8491bc82b' does not have access to the field 'clientrefererhost' from the path"
+    },
+    {
+      "call": "GraphQL httpRequestsAdaptiveGroups clientRefererHost 30d",
+      "token_var": "CF_ESB_TOKEN",
+      "error": "HTTP 200: zone '112b55e97c7679e27f5cc9c8491bc82b' does not have access to the field 'clientrefererhost' from the path"
+    }
+  ],
+  "notes": [
+    "Web Analytics (RUM) counts come from the browser beacon; Cloudflare applies sampling, so small numbers are estimates.",
+    "Web Analytics 'visits' counts pageloads that start a visit (entry pages); used here as the visitors figure.",
+    "Zone HTTP analytics counts every request that reached Cloudflare, including bots, crawlers and vulnerability scans.",
+    "Daily Web Analytics buckets are Pacific calendar days; zone daily buckets are UTC calendar days."
+  ]
+}

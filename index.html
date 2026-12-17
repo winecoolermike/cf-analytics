@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Analytics Dashboard · whatceosbuy.com traffic, visitors and bandwidth</title>
+<meta name="description" content="Private dashboard of website traffic for whatceosbuy.com: visitors, pageviews, bandwidth, daily trends, top pages, referrers and countries for the last 7 and 30 days.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<link rel="canonical" href="https://winecoolermike.github.io/cf-analytics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Web Analytics Dashboard">
+<meta property="og:title" content="Web Analytics Dashboard · whatceosbuy.com">
+<meta property="og:description" content="Private dashboard of visitors, pageviews, bandwidth, top pages, referrers and countries for whatceosbuy.com.">
+<meta property="og:url" content="https://winecoolermike.github.io/cf-analytics/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Web Analytics Dashboard · whatceosbuy.com">
+<meta name="twitter:description" content="Private dashboard of visitors, pageviews, bandwidth, top pages, referrers and countries for whatceosbuy.com.">
+<meta name="theme-color" content="#0a0e14">
+<style>
+:root{--bg:#0a0e14;--card:#111826;--line:#1f2a3d;--text:#e6edf5;--muted:#8b9bb4;--accent:#38e1c6;--accent2:#f5c542;--good:#22c55e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{padding:20px 16px 8px;max-width:1200px;margin:0 auto}
+h1{font-size:1.6rem;margin:0 0 4px;color:var(--accent)}
+h2{font-size:1.1rem;margin:28px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:.95rem;margin:0 0 8px;color:var(--muted);font-weight:600}
+.sub{color:var(--muted);margin:0}
+main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.controls label{color:var(--muted);font-size:.85rem}
+select,button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.95rem}
+button{cursor:pointer}
+button.active{border-color:var(--accent);color:var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi .v{font-size:1.6rem;font-weight:700}
+.kpi .l{color:var(--muted);font-size:.8rem}
+.kpi.alt .v{color:var(--accent2)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:6px;background:var(--accent);border-radius:3px;opacity:.7}
+svg{width:100%;height:auto;display:block}
+.note{color:var(--muted);font-size:.85rem}
+.legend span{display:inline-block;margin-right:14px;font-size:.85rem;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:middle}
+footer{max-width:1200px;margin:0 auto;padding:10px 16px 30px;color:var(--muted);font-size:.8rem}
+.err{color:#ef4444}
+</style>
+</head>
+<body>
+<header>
+  <h1>Web Analytics Dashboard</h1>
+  <p class="sub">Traffic for <span id="domainLabel">whatceosbuy.com</span> · Last refreshed: <strong id="refreshed">loading…</strong></p>
+</header>
+<main>
+  <div class="controls">
+    <label for="domainSel">Domain</label>
+    <select id="domainSel" aria-label="Domain"></select>
+    <span style="flex:1"></span>
+    <button data-win="7d" class="active">Last 7 days</button>
+    <button data-win="30d">Last 30 days</button>
+  </div>
+
+  <section aria-labelledby="h-overview">
+    <h2 id="h-overview">Overview</h2>
+    <h3>Web Analytics (browser beacon, real visitors)</h3>
+    <div class="kpis" id="kpiWeb"></div>
+    <h3 style="margin-top:14px">Edge traffic at the CDN (all requests, includes bots and scanners)</h3>
+    <div class="kpis" id="kpiZone"></div>
+  </section>
+
+  <section aria-labelledby="h-trend">
+    <h2 id="h-trend">Daily trend</h2>
+    <div class="panel">
+      <div class="legend"><span><i style="background:#38e1c6"></i>Edge pageviews (UTC day)</span><span><i style="background:#f5c542"></i>Edge unique IPs (UTC day)</span><span><i style="background:#a78bfa"></i>Web Analytics pageviews (Pacific day)</span></div>
+      <svg id="chart" viewBox="0 0 900 300" role="img" aria-label="Daily trend chart"></svg>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-pages">
+    <h2 id="h-pages">Top pages</h2>
+    <div class="grid2">
+      <div class="panel"><h3>Web Analytics pageviews</h3><table id="tPagesWeb"></table></div>
+      <div class="panel"><h3>Edge visits by path</h3><table id="tPagesZone"></table></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-ref">
+    <h2 id="h-ref">Referrers</h2>
+    <div class="panel"><h3>Web Analytics referrer hosts</h3><table id="tRef"></table><p class="note" id="refNote"></p></div>
+  </section>
+
+  <section aria-labelledby="h-countries">
+    <h2 id="h-countries">Countries</h2>
+    <div class="grid2">
+      <div class="panel"><h3>Web Analytics pageviews</h3><table id="tCtryWeb"></table></div>
+      <div class="panel"><h3>Edge visits by country</h3><table id="tCtryZone"></table></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-notes">
+    <h2 id="h-notes">Data notes</h2>
+    <div class="panel"><ul id="notes" class="note"></ul></div>
+  </section>
+</main>
+<footer>Static dashboard refreshed weekly and on demand. Data is a snapshot, not live.</footer>
+<script>
+(function(){
+  var state={data:null,site:0,win:"7d"};
+  var $=function(id){return document.getElementById(id)};
+  function fmt(n){return n==null?"—":Number(n).toLocaleString("en-US")}
+  function bytes(n){if(n==null)return"—";var u=["B","KB","MB","GB","TB"],i=0;while(n>=1024&&i<u.length-1){n/=1024;i++}return n.toFixed(i?1:0)+" "+u[i]}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function kpi(el,items){el.innerHTML=items.map(function(k){return '<div class="kpi'+(k.alt?' alt':'')+'"><div class="v">'+k.v+'</div><div class="l">'+esc(k.l)+'</div></div>'}).join("")}
+  function table(el,cols,rows){
+    if(!rows||!rows.length){el.innerHTML='<tr><td class="note">No data in this window.</td></tr>';return}
+    var max=Math.max.apply(null,rows.map(function(r){return r[cols[1].k]||0}))||1;
+    el.innerHTML='<tr>'+cols.map(function(c,i){return '<th class="'+(i?'n':'')+'">'+esc(c.l)+'</th>'}).join("")+'<th></th></tr>'+
+      rows.map(function(r){return '<tr>'+cols.map(function(c,i){return '<td class="'+(i?'n':'')+'">'+(i?fmt(r[c.k]):esc(r[c.k]))+'</td>'}).join("")+'<td style="width:25%"><div class="bar" style="width:'+Math.round(100*(r[cols[1].k]||0)/max)+'%"></div></td></tr>'}).join("")
+  }
+  function chart(){
+    var s=state.data.sites[state.site].windows, w=s[state.win], svg=$("chart");
+    var zd=(w.zone&&w.zone.daily)||[], wa=(w.web_analytics&&w.web_analytics.daily)||[];
+    var W=900,H=300,L=44,R=10,T=12,B=40, pw=W-L-R, ph=H-T-B;
+    var n=Math.max(zd.length,1);
+    var max=Math.max(1,Math.max.apply(null,zd.map(function(d){return Math.max(d.pageviews,d.uniques)})),Math.max.apply(null,wa.map(function(d){return d.pageviews})));
+    var step=Math.pow(10,Math.floor(Math.log10(max))); if(max/step<2)step/=2; var top=Math.ceil(max/step)*step;
+    var bw=pw/n*0.38;
+    var x=function(i){return L+(i+0.5)*pw/n}, y=function(v){return T+ph-ph*v/top};
+    var o="";
+    for(var g=0;g<=4;g++){var v=top*g/4;o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#1f2a3d"/><text x="'+(L-6)+'" y="'+(y(v)+4)+'" fill="#8b9bb4" font-size="11" text-anchor="end">'+fmt(Math.round(v))+'</text>'}
+    var labEvery=n>10?5:1;
+    zd.forEach(function(d,i){
+      o+='<rect x="'+(x(i)-bw)+'" y="'+y(d.pageviews)+'" width="'+bw+'" height="'+(T+ph-y(d.pageviews))+'" fill="#38e1c6"><title>'+d.date+': '+d.pageviews+' edge pageviews</title></rect>';
+      o+='<rect x="'+x(i)+'" y="'+y(d.uniques)+'" width="'+bw+'" height="'+(T+ph-y(d.uniques))+'" fill="#f5c542"><title>'+d.date+': '+d.uniques+' unique IPs</title></rect>';
+      if(i%labEvery===0||i===n-1)o+='<text x="'+x(i)+'" y="'+(H-B+16)+'" fill="#8b9bb4" font-size="10" text-anchor="middle">'+d.date.slice(5)+'</text>';
+    });
+    if(wa.length){
+      var pts=wa.map(function(d,i){var xi=zd.length?L+(i+0.5)*pw/zd.length:L;return xi.toFixed(1)+","+y(d.pageviews).toFixed(1)});
+      o+='<polyline fill="none" stroke="#a78bfa" stroke-width="2" points="'+pts.join(" ")+'"/>';
+      wa.forEach(function(d,i){if(d.pageviews){var xi=L+(i+0.5)*pw/zd.length;o+='<circle cx="'+xi+'" cy="'+y(d.pageviews)+'" r="4" fill="#a78bfa"><title>'+d.date+' PT: '+d.pageviews+' Web Analytics pageviews</title></circle>'}});
+    }
+    svg.innerHTML=o;
+  }
+  function render(){
+    var d=state.data, site=d.sites[state.site], w=site.windows[state.win], wa=w.web_analytics||{}, z=w.zone||{};
+    $("domainLabel").textContent=site.domain;
+    $("refreshed").textContent=d.generated_at_pacific;
+    var wl=state.win==="7d"?"7 days":"30 days";
+    kpi($("kpiWeb"), wa.ok?[
+      {v:fmt(wa.visits),l:"Visits ("+wl+")"},
+      {v:fmt(wa.pageviews),l:"Pageviews ("+wl+")"}
+    ]:[{v:"—",l:"Web Analytics unavailable: "+(wa.error||"")}]);
+    kpi($("kpiZone"), z.ok||z.daily_ok?[
+      {v:fmt(z.visits),l:"Edge visits ("+wl+", rolling)",alt:1},
+      {v:fmt(z.pageviews),l:"Edge pageviews (UTC days)",alt:1},
+      {v:fmt(z.requests),l:"Edge requests (rolling)",alt:1},
+      {v:bytes(z.bytes),l:"Bandwidth (UTC days)",alt:1},
+      {v:fmt(z.daily_uniques_sum),l:"Sum of daily unique IPs",alt:1}
+    ]:[{v:"—",l:"Edge data unavailable"}]);
+    table($("tPagesWeb"),[{k:"name",l:"Page"},{k:"pageviews",l:"Pageviews"},{k:"visits",l:"Visits"}],wa.top_pages);
+    table($("tPagesZone"),[{k:"path",l:"Path"},{k:"visits",l:"Visits"},{k:"requests",l:"Requests"}],z.top_pages_by_visits);
+    table($("tRef"),[{k:"name",l:"Referrer"},{k:"pageviews",l:"Pageviews"},{k:"visits",l:"Visits"}],wa.referrers);
+    $("refNote").textContent=(z.referrers&&!z.referrers.ok)?"Edge referrer data is not available on this zone's plan, so referrers come from Web Analytics only.":"";
+    table($("tCtryWeb"),[{k:"name",l:"Country"},{k:"pageviews",l:"Pageviews"},{k:"visits",l:"Visits"}],wa.countries);
+    table($("tCtryZone"),[{k:"country",l:"Country"},{k:"visits",l:"Visits"},{k:"requests",l:"Requests"}],z.countries_by_visits);
+    var notes=(d.notes||[]).slice();
+    if(z.daily_note)notes.push(z.daily_note);
+    (d.errors||[]).forEach(function(e){notes.push("Call issue: "+e.call+" → "+e.error)});
+    $("notes").innerHTML=notes.map(function(n){return "<li>"+esc(n)+"</li>"}).join("");
+    chart();
+  }
+  fetch("data/analytics.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+    state.data=d;
+    $("domainSel").innerHTML=d.sites.map(function(s,i){return '<option value="'+i+'">'+esc(s.domain)+'</option>'}).join("");
+    render();
+  }).catch(function(e){$("refreshed").innerHTML='<span class="err">could not load data</span>'});
+  $("domainSel").addEventListener("change",function(e){state.site=+e.target.value;render()});
+  document.querySelectorAll("button[data-win]").forEach(function(b){b.addEventListener("click",function(){
+    state.win=b.dataset.win;document.querySelectorAll("button[data-win]").forEach(function(x){x.classList.toggle("active",x===b)});render()})});
+  window.addEventListener("resize",function(){if(state.data)chart()});
+})();
+</script>
+</body>
+</html>
