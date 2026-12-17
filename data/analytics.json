@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T02:42:34Z",
-  "generated_at_pacific": "Dec 16, 2026 06:42 PM PST",
+  "generated_at_utc": "2026-12-17T02:44:48Z",
+  "generated_at_pacific": "Dec 16, 2026 06:44 PM PST",
   "account_id": "99d8c5b58736116cdcffe5eba5a658cb",
   "token_var_used": "CF_ESB_TOKEN",
   "token_probes": [
@@ -116,66 +116,66 @@
           },
           "zone": {
             "ok": true,
-            "requests": 14095,
-            "visits": 936,
-            "bytes_adaptive": 63358463,
+            "requests": 14163,
+            "visits": 965,
+            "bytes_adaptive": 65065649,
             "top_pages_by_visits": [
               {
                 "path": "/",
-                "requests": 1231,
-                "visits": 464
+                "requests": 1237,
+                "visits": 466
               },
               {
                 "path": "/nvda",
-                "requests": 67,
-                "visits": 29
+                "requests": 72,
+                "visits": 31
               },
               {
                 "path": "/intc",
-                "requests": 58,
-                "visits": 26
+                "requests": 60,
+                "visits": 27
               },
               {
                 "path": "/pltr",
-                "requests": 56,
-                "visits": 26
+                "requests": 58,
+                "visits": 27
               },
               {
                 "path": "/hood",
-                "requests": 54,
-                "visits": 23
+                "requests": 56,
+                "visits": 24
               },
               {
                 "path": "/amzn",
-                "requests": 49,
-                "visits": 23
+                "requests": 51,
+                "visits": 24
               },
               {
                 "path": "/spcx",
-                "requests": 50,
-                "visits": 21
+                "requests": 52,
+                "visits": 22
               },
               {
                 "path": "/googl",
-                "requests": 40,
-                "visits": 21
+                "requests": 42,
+                "visits": 22
               },
               {
                 "path": "/avgo",
-                "requests": 45,
-                "visits": 20
+                "requests": 47,
+                "visits": 21
               },
               {
                 "path": "/nok",
-                "requests": 33,
-                "visits": 20
+                "requests": 35,
+                "visits": 21
               }
             ],
             "countries_by_visits": [
               {
                 "country": "US",
-                "requests": 2526,
-                "visits": 688
+                "requests": 2590,
+                "visits": 717
               },
               {
                 "country": "DE",
@@ -231,8 +231,8 @@
               },
               {
                 "country": "US",
-                "requests": 2526,
-                "visits": 688
+                "requests": 2590,
+                "visits": 717
               },
               {
                 "country": "BE",
@@ -339,19 +339,19 @@
               },
               {
                 "date": "2026-12-17",
-                "requests": 149,
-                "pageviews": 70,
-                "uniques": 56,
-                "bytes": 2292721,
+                "requests": 163,
+                "pageviews": 76,
+                "uniques": 65,
+                "bytes": 2511880,
                 "threats": 0
               }
             ],
             "daily_note": "UTC calendar days from 2026-12-10 to 2026-12-17 (first and last day may be partial relative to the rolling window).",
-            "pageviews": 1307,
-            "bytes": 63042719,
-            "requests_daily_sum": 13378,
+            "pageviews": 1313,
+            "bytes": 63261878,
+            "requests_daily_sum": 13392,
             "threats": 90,
-            "daily_uniques_sum": 991
+            "daily_uniques_sum": 1000
           }
         },
         "30d": {
@@ -570,9 +570,9 @@
           },
           "zone": {
             "ok": true,
-            "requests": 44410,
-            "visits": 3240,
-            "bytes_adaptive": 229865370,
+            "requests": 44480,
+            "visits": 3250,
+            "bytes_adaptive": 230158090,
             "top_pages_by_visits": [
               {
                 "path": "/",
@@ -601,7 +601,7 @@
               },
               {
                 "path": "/crwv",
-                "requests": 170,
+                "requests": 180,
                 "visits": 100
               },
               {
@@ -610,13 +610,13 @@
                 "visits": 100
               },
               {
-                "path": "/googl",
-                "requests": 120,
+                "path": "/rklb",
+                "requests": 180,
                 "visits": 90
               },
               {
-                "path": "/rklb",
-                "requests": 180,
+                "path": "/googl",
+                "requests": 120,
                 "visits": 90
               },
               {
@@ -628,8 +628,8 @@
             "countries_by_visits": [
               {
                 "country": "US",
-                "requests": 10180,
-                "visits": 2390
+                "requests": 10240,
+                "visits": 2400
               },
               {
                 "country": "GB",
@@ -690,8 +690,8 @@
               },
               {
                 "country": "US",
-                "requests": 10180,
-                "visits": 2390
+                "requests": 10240,
+                "visits": 2400
               },
               {
                 "country": "GB",
@@ -977,19 +977,19 @@
               },
               {
                 "date": "2026-12-17",
-                "requests": 149,
-                "pageviews": 70,
-                "uniques": 56,
-                "bytes": 2292721,
+                "requests": 163,
+                "pageviews": 76,
+                "uniques": 65,
+                "bytes": 2511880,
                 "threats": 0
               }
             ],
             "daily_note": "UTC calendar days from 2026-11-17 to 2026-12-17 (first and last day may be partial relative to the rolling window).",
-            "pageviews": 4186,
-            "bytes": 214136200,
-            "requests_daily_sum": 38819,
+            "pageviews": 4192,
+            "bytes": 214355359,
+            "requests_daily_sum": 38833,
             "threats": 253,
-            "daily_uniques_sum": 3790
+            "daily_uniques_sum": 3799
           }
         }
       }
